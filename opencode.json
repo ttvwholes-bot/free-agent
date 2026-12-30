@@ -1,0 +1,245 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "groq/openai/gpt-oss-120b",
+  "instructions": [
+    "memory/LESSONS.md"
+  ],
+  "share": "disabled",
+  "commands": {
+    "learn": {
+      "description": "Save what we learned this session to memory/LESSONS.md",
+      "template": "Update memory/LESSONS.md now. Append ONE short dated line (today's date) under '## Lessons' about the work in this session: what worked, what failed, and what to do next time. If the user stated a preference this session, also append one dated line under '## Preferences'. Never delete or rewrite old lines. Never write keys, passwords or tokens. Then reply with only the line(s) you added."
+    }
+  },
+  "policies": [
+    {
+      "action": "provider.use",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "provider.use",
+      "resource": "groq",
+      "effect": "allow"
+    },
+    {
+      "action": "provider.use",
+      "resource": "orfree",
+      "effect": "allow"
+    },
+    {
+      "action": "provider.use",
+      "resource": "google",
+      "effect": "allow"
+    },
+    {
+      "action": "provider.use",
+      "resource": "ollama",
+      "effect": "allow"
+    }
+  ],
+  "agents": {
+    "qwen": {
+      "mode": "all",
+      "model": "ollama/qwen3.5-agent:2b",
+      "description": "Optional local Qwen 3.5 2B through Ollama: free, private, no rate limits. Give it small, clear jobs: one file, a short script, a summary, a rename. Not for long multi-step work."
+    }
+  },
+  "providers": {
+    "orfree": {
+      "name": "OpenRouter (free only)",
+      "canonical": "openrouter",
+      "env": [
+        "OPENROUTER_API_KEY"
+      ],
+      "models": {
+        "z-ai/glm-5.3:free": {},
+        "nvidia/nemotron-3-ultra-550b-a55b:free": {},
+        "nvidia/nemotron-3.5-super-vl:free": {},
+        "nvidia/nemotron-3.5-lightning:free": {},
+        "google/gemma-4-26b-a4b-it:free": {},
+        "prime-intellect/intellect-4:free": {}
+      }
+    }
+  },
+  "permissions": [
+    {
+      "action": "read",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "glob",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "grep",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "edit",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "action": "external_directory",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "action": "webfetch",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "action": "read",
+      "resource": "*.ssh*",
+      "effect": "deny"
+    },
+    {
+      "action": "edit",
+      "resource": "*.ssh*",
+      "effect": "deny"
+    },
+    {
+      "action": "glob",
+      "resource": "*.ssh*",
+      "effect": "deny"
+    },
+    {
+      "action": "grep",
+      "resource": "*.ssh*",
+      "effect": "deny"
+    },
+    {
+      "action": "external_directory",
+      "resource": "*.ssh*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*.ssh*",
+      "effect": "deny"
+    },
+    {
+      "action": "read",
+      "resource": "*.gnupg*",
+      "effect": "deny"
+    },
+    {
+      "action": "edit",
+      "resource": "*.gnupg*",
+      "effect": "deny"
+    },
+    {
+      "action": "glob",
+      "resource": "*.gnupg*",
+      "effect": "deny"
+    },
+    {
+      "action": "grep",
+      "resource": "*.gnupg*",
+      "effect": "deny"
+    },
+    {
+      "action": "external_directory",
+      "resource": "*.gnupg*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*.gnupg*",
+      "effect": "deny"
+    },
+    {
+      "action": "read",
+      "resource": "*.aws*",
+      "effect": "deny"
+    },
+    {
+      "action": "edit",
+      "resource": "*.aws*",
+      "effect": "deny"
+    },
+    {
+      "action": "glob",
+      "resource": "*.aws*",
+      "effect": "deny"
+    },
+    {
+      "action": "grep",
+      "resource": "*.aws*",
+      "effect": "deny"
+    },
+    {
+      "action": "external_directory",
+      "resource": "*.aws*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*.aws*",
+      "effect": "deny"
+    },
+    {
+      "action": "read",
+      "resource": "*.env",
+      "effect": "deny"
+    },
+    {
+      "action": "read",
+      "resource": "*.env.*",
+      "effect": "deny"
+    },
+    {
+      "action": "read",
+      "resource": "*.pem",
+      "effect": "deny"
+    },
+    {
+      "action": "webfetch",
+      "resource": "*://localhost*",
+      "effect": "deny"
+    },
+    {
+      "action": "webfetch",
+      "resource": "*://127.*",
+      "effect": "deny"
+    },
+    {
+      "action": "webfetch",
+      "resource": "*://192.168.*",
+      "effect": "deny"
+    },
+    {
+      "action": "webfetch",
+      "resource": "*://10.*",
+      "effect": "deny"
+    },
+    {
+      "action": "webfetch",
+      "resource": "*://172.16.*",
+      "effect": "deny"
+    },
+    {
+      "action": "webfetch",
+      "resource": "*://[::1]*",
+      "effect": "deny"
+    },
+    {
+      "action": "webfetch",
+      "resource": "*://169.254.*",
+      "effect": "deny"
+    }
+  ],
+  "websearch": {
+    "provider": "exa"
+  }
+}

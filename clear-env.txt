@@ -1,0 +1,15 @@
+# Environment variables Free Agent clears before it starts, for its own window only.
+# One per line. A name ending in * clears every variable that starts with it.
+# Paid AI keys are cleared so the agent can only reach the free providers in opencode.json.
+ANTHROPIC_*
+OPENAI_*
+AZURE_*
+AWS_*
+XAI_API_KEY
+MISTRAL_API_KEY
+DEEPSEEK_API_KEY
+# Tokens that would let the agent act on your accounts:
+GITHUB_TOKEN
+GH_TOKEN
+# Add anything else the agent should never see, for example another app's keys:
+# MYAPP_*
