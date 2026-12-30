@@ -1,0 +1,5 @@
+# Optional local helper for Free Agent: Qwen 3.5 2B with a 16k context window.
+#   ollama pull qwen3.5:2b
+#   ollama create qwen3.5-agent:2b -f ollama/Modelfile
+FROM qwen3.5:2b
+PARAMETER num_ctx 16384
