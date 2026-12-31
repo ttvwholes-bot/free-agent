@@ -1,12 +1,12 @@
 # free-agent
 
-Made by [Pixel Agent Office](https://pixel-agent-office.pages.dev): pixel art offices and live dashboards for AI agents and bots.
+Made by [wholescode](https://wholescode.pages.dev): pixel art offices and live dashboards for AI agents and bots.
 
 A ready-made setup that runs [OpenCode](https://github.com/anomalyco/opencode), the open-source AI coding agent, on free AI tiers and local models only. Paid providers are switched off, every shell command asks you first, secret files are blocked, and the agent keeps a small notes file it reads at the start of each task.
 
-> **Support this project:** if it saves you time, [buy me a coffee on Ko-fi](https://ko-fi.com/wholescode). Need a custom bot, data logger or dashboard? See [our website](https://pixel-agent-office.pages.dev) or [hire me on Fiverr](https://www.fiverr.com/wholescode/build-a-live-pixel-art-office-dashboard-for-your-ai-agents-or-bots).
+> **Support this project:** if it saves you time, [buy me a coffee on Ko-fi](https://ko-fi.com/wholescode). Need a custom bot, data logger or dashboard? See [our website](https://wholescode.pages.dev) or [hire me on Fiverr](https://www.fiverr.com/wholescode/build-a-live-pixel-art-office-dashboard-for-your-ai-agents-or-bots).
 
-> **Not affiliated with OpenCode.** This repo is a config and launcher for OpenCode. It is not built by the OpenCode team and is not affiliated with them in any way. OpenCode is not included: you install it from its own source. OpenCode is MIT-licensed, © opencode.
+> **Not affiliated with OpenCode.** This repo is a config and launcher for OpenCode. It is not built by the OpenCode team and is not affiliated with them in any way. OpenCode is not included: you install it from its own source. OpenCode is MIT-licensed, Â© opencode.
 
 ## What's in it
 
